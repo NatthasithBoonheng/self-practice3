@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My App</title>
+  <link rel="stylesheet" href="src/css/style.css">
+  <link rel="stylesheet" href="src/css/reserve.css">
+</head>
+<body>
+  <div class="header">
+    <div>Study Plan Declaration and Course Reservation</div>
+    <div id="profile">
+        <p class="ecors-fullname">Welcome, </p>
+    </div>
+  </div>
+
+  <p data-cy="current-message" class="current-message"></p>
+  <p data-cy="current-period" class="current-period"></p>
+  <p data-cy="next-message" class="next-message"></p>
+  <p data-cy="next-period" class="next-period"></p>
+
+  <div class="declared-plan">Declaration Status: <span class="ecors-declared-plan">Not Declared</span></div>
+
+  <div class="content">
+    <h3>Declare Your Major</h3>
+    <form class="declare-form">
+      <label for="plan-select">Select Major:</label>
+      <select name="plan-id" id="plan-select" class="ecors-dropdown-plan">
+          <option value="" >-- Select Major --</option>
+      </select>
+      <button class="ecors-button-declare" disabled type="submit">Declare</button>
+    </form>
+  </div>
+
+  <dialog class="ecors-dialog">
+    <p class="ecors-dialog-message"></p>
+    <button class="ecors-button-dialog">Ok</button>
+  </dialog>
+  <script src="src/js/reserve.js" type="module" ></script>
+</body>
+</html>
